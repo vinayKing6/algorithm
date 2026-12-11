@@ -3,10 +3,13 @@ tags:
   - greedy
   - interval_scheduling
   - mid
-date: 2026-03-19
-练习次数: 2
+date: 2026-08-08
+练习次数: 3
 ---
-思路:
+# 题目
+
+[906. 区间分组](https://www.acwing.com/problem/content/description/908/)
+# 思路:
 
 ﻿ [**https://www.acwing.com/solution/content/14773/** ](https://www.acwing.com/solution/content/14773/)﻿
 
@@ -26,7 +29,7 @@ date: 2026-03-19
 
 该算法本质是贪心选择：每次尽可能将区间放入右端点最小的组，若无法放入则必须开新组，从而保证组数最少。
 
-代码:
+# 代码:
 
 ```c++
 // 包含所有常用标准库的头文件

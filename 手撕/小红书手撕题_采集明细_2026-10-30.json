@@ -1,0 +1,1357 @@
+{
+  "metadata": {
+    "collected_on": "2026-10-30",
+    "timezone": "Asia/Shanghai",
+    "platform": "小红书",
+    "access": "用户已登录的 Microsoft Edge；通过页面可见正文与辅助功能文本读取",
+    "queries": [
+      "手撕 算法 面经",
+      "手撕 面经 后端"
+    ],
+    "reviewed_notes": 18,
+    "included_notes": 12,
+    "count_unit": "含该题的不同笔记数，每篇每题最多1次",
+    "limitations": [
+      "便利样本，搜索结果受关键词、个性化与可见范围影响，非全站统计或真实面试概率",
+      "混合单场面经、面经汇总与一篇题目讲解，汇总帖会贡献更多题型",
+      "未系统提取图片、评论或链接外部仓库，部分来源只有正文题目",
+      "显示日期为页面原样，未显示年份的日期不补年份",
+      "不计作者声称的面试场数、点赞量或同篇重复次数",
+      "不同笔记可能描述相同面试事件，未能跨作者验证事件独立性"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.xiaohongshu.com/explore/69b594bf000000002202a308",
+      "title": "开源一下最近找实习中遇到的手撕🥲",
+      "display_date": "03-19",
+      "type": "个人面经汇总",
+      "questions": [
+        "最长连续序列",
+        "编辑距离",
+        "岛屿数量",
+        "数组中的第K个最大元素",
+        "知道秘密的人数（题意未详）",
+        "MHA（含 Mask 变体）",
+        "选最少的数使总和大于 target",
+        "按 IoU 合并最小外接矩形",
+        "用给定数字拼出小于 n 的最大数",
+        "双杯测临界楼层（50层）",
+        "手写神经网络并使 loss 下降"
+      ]
+    },
+    {
+      "id": "S02",
+      "url": "https://www.xiaohongshu.com/explore/6ab280430000000033026a78",
+      "title": "面试手撕算法题目速成",
+      "display_date": "09-27",
+      "type": "个人面经汇总",
+      "questions": [
+        "MHA（含 Mask 变体）",
+        "Top-k / Top-p 采样",
+        "GRPO loss",
+        "Sequence Packing",
+        "合并区间",
+        "搜索二维数组（版本未注明）",
+        "最长递增子序列",
+        "编辑距离",
+        "括号匹配（规则未详）",
+        "数组中的第K个最大元素",
+        "最长有效括号",
+        "打家劫舍 I",
+        "反转链表",
+        "合并两个有序数组",
+        "最长回文串长度（题意待确认）",
+        "最长公共子序列（含回溯）",
+        "岛屿数量",
+        "零钱兑换",
+        "单词拆分 I",
+        "电池寿命（贪心，题意未详）",
+        "最长重复子数组",
+        "二叉搜索树的最近公共祖先",
+        "快速排序",
+        "打家劫舍 II",
+        "买卖股票 II",
+        "长度最小的子数组",
+        "寻找峰值",
+        "无辅助数据结构逆序栈",
+        "单词拆分 II"
+      ]
+    },
+    {
+      "id": "S03",
+      "url": "https://www.xiaohongshu.com/explore/69fdf4cf000000001a037922",
+      "title": "总结一些 llm 面试的手撕",
+      "display_date": "05-08",
+      "type": "本人及身边人面经汇总",
+      "questions": [
+        "三数之和",
+        "数组中的第K个最大元素",
+        "接雨水",
+        "反转链表",
+        "K个一组翻转链表",
+        "合并K个有序链表",
+        "验证二叉搜索树",
+        "最长回文子串",
+        "最长递增子序列",
+        "打家劫舍（版本未注明）",
+        "买卖股票（版本未注明）",
+        "编辑距离",
+        "滑动窗口最大值",
+        "MHA（含 Mask 变体）",
+        "RoPE",
+        "KL 散度",
+        "GAE",
+        "GRPO loss",
+        "FlashAttention",
+        "KV Cache",
+        "梯度裁剪",
+        "双沙漏计时（4、7分钟计9分钟）",
+        "赛马找最快（条件未详）",
+        "毒酒与小白鼠（二进制编码）"
+      ]
+    },
+    {
+      "id": "S04",
+      "url": "https://www.xiaohongshu.com/explore/69887c4f000000000c035613",
+      "title": "大模型算法面经整理-高频手撕题",
+      "display_date": "02-08",
+      "type": "个人面经汇总",
+      "questions": [
+        "搜索插入位置",
+        "跳跃游戏",
+        "可被3整除的最大和",
+        "最长山峰形子序列",
+        "和为K的子数组",
+        "买卖股票（版本未注明）",
+        "括号生成",
+        "数组中的第K个最大元素",
+        "螺旋数组第n个数",
+        "最长回文子串",
+        "合并两个有序数组",
+        "接雨水",
+        "Softmax",
+        "单头 / Self-Attention",
+        "卷积神经网络",
+        "LSTM",
+        "交叉熵"
+      ]
+    },
+    {
+      "id": "S05",
+      "url": "https://www.xiaohongshu.com/explore/693ab61c000000001d03c356",
+      "title": "总结一下碰到的面试手撕（大模型算法实习）",
+      "display_date": "2025-12-11",
+      "type": "个人面经汇总",
+      "questions": [
+        "前移元素得到目标排列的最少操作数",
+        "图像卷积",
+        "滑雪（记忆化搜索）",
+        "接雨水"
+      ]
+    },
+    {
+      "id": "S06",
+      "url": "https://www.xiaohongshu.com/explore/69ff075200000000230146bd",
+      "title": "面试常考手撕算法题汇总",
+      "display_date": "08-06",
+      "type": "个人面经汇总",
+      "questions": [
+        "二叉树中的最大路径和",
+        "二叉树的直径",
+        "二叉树的层序遍历",
+        "二叉树的前序遍历",
+        "二叉树的后序遍历",
+        "二叉树的中序遍历",
+        "路径总和 III",
+        "每日温度",
+        "字符串解码",
+        "岛屿数量",
+        "全排列",
+        "分割回文串",
+        "子集",
+        "无重复字符的最长子串",
+        "最大子数组和",
+        "最长递增子序列",
+        "反转链表",
+        "合并两个有序链表",
+        "K个一组翻转链表",
+        "环形链表",
+        "LRU 缓存",
+        "完全平方数",
+        "零钱兑换",
+        "买卖股票（版本未注明）",
+        "数组中的第K个最大元素",
+        "大数相加",
+        "判断一棵树是否为另一棵树的子树"
+      ]
+    },
+    {
+      "id": "S07",
+      "url": "https://www.xiaohongshu.com/explore/69e5a2e6000000001a034a76",
+      "title": "面试手撕统计",
+      "display_date": "04-20",
+      "type": "个人后端面经汇总",
+      "questions": [
+        "合并K个有序链表",
+        "模拟栈",
+        "反转链表",
+        "最大子数组和",
+        "三数之和",
+        "限定时间单页或双页读取的最大收益（规则未详）",
+        "最长递增子序列的最大和",
+        "搜索旋转排序数组",
+        "最小栈",
+        "LRU 缓存",
+        "水果成篮",
+        "最长公共子串",
+        "前缀树",
+        "最长回文子串",
+        "全排列"
+      ]
+    },
+    {
+      "id": "S08",
+      "url": "https://www.xiaohongshu.com/explore/68eb7a4b0000000005031ae6",
+      "title": "秋招手撕合集",
+      "display_date": "2025-10-12",
+      "type": "本人及朋友面经汇总",
+      "questions": [
+        "快速排序",
+        "数组中的第K个最大元素",
+        "数组中最小的K个数",
+        "打家劫舍 III",
+        "K个一组翻转链表",
+        "整数平方根",
+        "最长回文子串",
+        "单头 / Self-Attention",
+        "最小路径和",
+        "链表中倒数第n个节点",
+        "编辑距离",
+        "最小覆盖子串",
+        "不同的子序列",
+        "最长公共子序列（含回溯）",
+        "课程表 II"
+      ]
+    },
+    {
+      "id": "S09",
+      "url": "https://www.xiaohongshu.com/explore/6ae414740000000006023dc0",
+      "title": "字节后端一面：手撕小于n的最大数",
+      "display_date": "5小时前 安徽",
+      "type": "题目讲解 / 二次整理",
+      "questions": [
+        "用给定数字拼出小于 n 的最大数"
+      ]
+    },
+    {
+      "id": "S10",
+      "url": "https://www.xiaohongshu.com/explore/6ab34a930000000013019164",
+      "title": "字节 一面面经",
+      "display_date": "09-23",
+      "type": "单场后端面经",
+      "questions": [
+        "SQL 去重",
+        "滑动窗口（题干未详）"
+      ]
+    },
+    {
+      "id": "S11",
+      "url": "https://www.xiaohongshu.com/explore/6ae1c394000000001f016376",
+      "title": "Day15：虾皮后端日常实习一面",
+      "display_date": "1天前 四川",
+      "type": "单场后端面经",
+      "questions": [
+        "合并区间"
+      ]
+    },
+    {
+      "id": "S12",
+      "url": "https://www.xiaohongshu.com/explore/68f748b3000000000301a37e",
+      "title": "后端秋招+实习 面试手撕编码题总结",
+      "display_date": "2025-10-21",
+      "type": "个人后端面经汇总（仅正文已确认部分）",
+      "questions": [
+        "LRU 缓存"
+      ]
+    }
+  ],
+  "rankings": [
+    {
+      "question": "数组中的第K个最大元素",
+      "category": "通用算法",
+      "count": 6,
+      "sample_share": 0.5,
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S06",
+        "S08"
+      ]
+    },
+    {
+      "question": "反转链表",
+      "category": "通用算法",
+      "count": 4,
+      "sample_share": 0.3333333333333333,
+      "sources": [
+        "S02",
+        "S03",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "question": "最长回文子串",
+      "category": "通用算法",
+      "count": 4,
+      "sample_share": 0.3333333333333333,
+      "sources": [
+        "S03",
+        "S04",
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "question": "编辑距离",
+      "category": "通用算法",
+      "count": 4,
+      "sample_share": 0.3333333333333333,
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S08"
+      ]
+    },
+    {
+      "question": "K个一组翻转链表",
+      "category": "通用算法",
+      "count": 3,
+      "sample_share": 0.25,
+      "sources": [
+        "S03",
+        "S06",
+        "S08"
+      ]
+    },
+    {
+      "question": "LRU 缓存",
+      "category": "通用算法",
+      "count": 3,
+      "sample_share": 0.25,
+      "sources": [
+        "S06",
+        "S07",
+        "S12"
+      ]
+    },
+    {
+      "question": "MHA（含 Mask 变体）",
+      "category": "模型与工程实现",
+      "count": 3,
+      "sample_share": 0.25,
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "question": "买卖股票（版本未注明）",
+      "category": "通用算法",
+      "count": 3,
+      "sample_share": 0.25,
+      "sources": [
+        "S03",
+        "S04",
+        "S06"
+      ],
+      "inferred_practice_version": "买卖股票 I（推定）",
+      "algorithm_category": "动态规划 / 一次买卖",
+      "inference_note": "按最基础的一次买入、一次卖出版本练习。"
+    },
+    {
+      "question": "岛屿数量",
+      "category": "通用算法",
+      "count": 3,
+      "sample_share": 0.25,
+      "sources": [
+        "S01",
+        "S02",
+        "S06"
+      ]
+    },
+    {
+      "question": "接雨水",
+      "category": "通用算法",
+      "count": 3,
+      "sample_share": 0.25,
+      "sources": [
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "question": "最长递增子序列",
+      "category": "通用算法",
+      "count": 3,
+      "sample_share": 0.25,
+      "sources": [
+        "S02",
+        "S03",
+        "S06"
+      ]
+    },
+    {
+      "question": "GRPO loss",
+      "category": "模型与工程实现",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "question": "三数之和",
+      "category": "通用算法",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S03",
+        "S07"
+      ]
+    },
+    {
+      "question": "全排列",
+      "category": "通用算法",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "question": "单头 / Self-Attention",
+      "category": "模型与工程实现",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S04",
+        "S08"
+      ]
+    },
+    {
+      "question": "合并K个有序链表",
+      "category": "通用算法",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S03",
+        "S07"
+      ]
+    },
+    {
+      "question": "合并两个有序数组",
+      "category": "通用算法",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S02",
+        "S04"
+      ]
+    },
+    {
+      "question": "合并区间",
+      "category": "通用算法",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S02",
+        "S11"
+      ]
+    },
+    {
+      "question": "快速排序",
+      "category": "通用算法",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S02",
+        "S08"
+      ]
+    },
+    {
+      "question": "最大子数组和",
+      "category": "通用算法",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "question": "最长公共子序列（含回溯）",
+      "category": "通用算法",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S02",
+        "S08"
+      ]
+    },
+    {
+      "question": "用给定数字拼出小于 n 的最大数",
+      "category": "通用算法",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S01",
+        "S09"
+      ]
+    },
+    {
+      "question": "零钱兑换",
+      "category": "通用算法",
+      "count": 2,
+      "sample_share": 0.16666666666666666,
+      "sources": [
+        "S02",
+        "S06"
+      ]
+    },
+    {
+      "question": "FlashAttention",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "question": "GAE",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "question": "KL 散度",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "question": "KV Cache",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "question": "LSTM",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "RoPE",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "question": "SQL 去重",
+      "category": "SQL",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S10"
+      ]
+    },
+    {
+      "question": "Sequence Packing",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "Softmax",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "Top-k / Top-p 采样",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "不同的子序列",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "question": "买卖股票 II",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "二叉搜索树的最近公共祖先",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "二叉树中的最大路径和",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "二叉树的中序遍历",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "二叉树的前序遍历",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "二叉树的后序遍历",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "二叉树的层序遍历",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "二叉树的直径",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "交叉熵",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "分割回文串",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "判断一棵树是否为另一棵树的子树",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "前移元素得到目标排列的最少操作数",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S05"
+      ]
+    },
+    {
+      "question": "前缀树",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "question": "单词拆分 I",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "单词拆分 II",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "卷积神经网络",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "双杯测临界楼层（50层）",
+      "category": "智力题",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "question": "双沙漏计时（4、7分钟计9分钟）",
+      "category": "智力题",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "question": "可被3整除的最大和",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "合并两个有序链表",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "和为K的子数组",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "图像卷积",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S05"
+      ]
+    },
+    {
+      "question": "大数相加",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "子集",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "字符串解码",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "完全平方数",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "寻找峰值",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "手写神经网络并使 loss 下降",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "question": "打家劫舍 I",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "打家劫舍 II",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "打家劫舍 III",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "question": "打家劫舍（版本未注明）",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ],
+      "inferred_practice_version": "打家劫舍 I（推定）",
+      "algorithm_category": "动态规划 / 线性状态转移",
+      "inference_note": "按线性房屋、不抢相邻房屋版本练习。"
+    },
+    {
+      "question": "括号匹配（规则未详）",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ],
+      "inferred_practice_version": "有效的括号（推定）",
+      "algorithm_category": "栈",
+      "inference_note": "按圆括号、方括号和花括号的合法嵌套匹配练习。"
+    },
+    {
+      "question": "括号生成",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "按 IoU 合并最小外接矩形",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "question": "搜索二维数组（版本未注明）",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ],
+      "inferred_practice_version": "二维数组中的查找（推定）",
+      "algorithm_category": "查找 / 矩阵阶梯搜索",
+      "inference_note": "按每行、每列分别递增的矩阵查找练习。"
+    },
+    {
+      "question": "搜索插入位置",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "搜索旋转排序数组",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "question": "数组中最小的K个数",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "question": "整数平方根",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "question": "无辅助数据结构逆序栈",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "无重复字符的最长子串",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "最小栈",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "question": "最小覆盖子串",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "question": "最小路径和",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "question": "最长公共子串",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "question": "最长回文串长度（题意待确认）",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ],
+      "inferred_practice_version": "最长回文串（字符可重排，推定）",
+      "algorithm_category": "哈希计数 / 贪心",
+      "inference_note": "题名强调长度，按统计字符后可重排构造的最长回文串练习。"
+    },
+    {
+      "question": "最长山峰形子序列",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "最长有效括号",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "最长连续序列",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "question": "最长递增子序列的最大和",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "question": "最长重复子数组",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "梯度裁剪",
+      "category": "模型与工程实现",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "question": "模拟栈",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "question": "每日温度",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "毒酒与小白鼠（二进制编码）",
+      "category": "智力题",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "question": "水果成篮",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "question": "滑动窗口最大值",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "question": "滑动窗口（题干未详）",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S10"
+      ],
+      "inferred_practice_version": "滑动窗口最大值（推定）",
+      "algorithm_category": "滑动窗口 / 单调队列",
+      "inference_note": "按固定窗口内求最大值的常见手撕版本练习。"
+    },
+    {
+      "question": "滑雪（记忆化搜索）",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S05"
+      ]
+    },
+    {
+      "question": "环形链表",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "电池寿命（贪心，题意未详）",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ],
+      "inferred_practice_version": "电池供电的最长运行时间（推定）",
+      "algorithm_category": "贪心 / 二分答案",
+      "inference_note": "按多块可更换电池为多台设备供电、最大化同时运行时间练习。"
+    },
+    {
+      "question": "知道秘密的人数（题意未详）",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S01"
+      ],
+      "inferred_practice_version": "知道秘密的人数（传播与遗忘，推定）",
+      "algorithm_category": "动态规划 / 差分",
+      "inference_note": "按获知秘密后延迟传播、若干天后遗忘的版本练习。"
+    },
+    {
+      "question": "螺旋数组第n个数",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "课程表 II",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "question": "赛马找最快（条件未详）",
+      "category": "智力题",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "question": "路径总和 III",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S06"
+      ]
+    },
+    {
+      "question": "跳跃游戏",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "question": "选最少的数使总和大于 target",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "question": "链表中倒数第n个节点",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "question": "长度最小的子数组",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "question": "限定时间单页或双页读取的最大收益（规则未详）",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S07"
+      ],
+      "inferred_practice_version": "限时阅读的最大收益（单页或双页，推定）",
+      "algorithm_category": "动态规划 / 序列决策",
+      "inference_note": "按顺序阅读，每单位时间选择读一页或连续两页，以总时限为状态求最大收益；双页收益按原题参数处理。"
+    },
+    {
+      "question": "验证二叉搜索树",
+      "category": "通用算法",
+      "count": 1,
+      "sample_share": 0.08333333333333333,
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "normalization_notes": {
+    "最长连续序列": "S01 原文“数组中最长连续子序列”，按常见题名归一化；未提供完整题干。",
+    "最长递增子序列": "S02 最长单调上升子序列；S03 明确带回溯。带回溯作为同一题变体合计；S07 的“最大和”不并入。",
+    "最长公共子序列（含回溯）": "S02 要求回溯结果，S08 未指定回溯，按基础问题合计。",
+    "MHA（含 Mask 变体）": "MHA 与 Multi-Head Attention 合并；S01 明确含 Mask。单头注意力另列，不计入 MHA。",
+    "单头 / Self-Attention": "S04 单头注意力与 S08 self-attention 按基础自注意力实现合计；无法确认两者完整代码要求相同。",
+    "用给定数字拼出小于 n 的最大数": "S01 未说明是否允许数字重复；S09 明确允许重复使用，作为题型合计，练习时需确认规则。",
+    "最长回文串长度（题意待确认）": "保留 S02 原描述，不推断为最长回文子串或可重排构造回文。",
+    "买卖股票（版本未注明）": "S03、S04、S06 只确认股票题型；不擅自归为 I、II、III 或 IV。S02 明确 II，单独计数。",
+    "图像卷积": "单独实现卷积算子与实现完整卷积神经网络不同，分别计数。",
+    "LRU 缓存": "S12 正文明示该题，图片中的其他题目未纳入；因此对这篇来源属于部分提取。",
+    "SQL 去重": "只提取到任务概述，没有表结构与去重规则。"
+  },
+  "excluded_sources": [
+    {
+      "url": "https://www.xiaohongshu.com/explore/6a4d12af000000002100b495",
+      "title": "具身面经⑤手撕代码合集",
+      "reason": "正文只有类别，具体题目主要在图片中，本次未提取"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/explore/69a5aea300000000220395ac",
+      "title": "整理了大模型面经中出现过的手撕代码",
+      "reason": "正文为代码仓库介绍，无已确认具体题名"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/explore/6aacfc910000000028036185",
+      "title": "百度多模态算法面经｜如流让我颜面尽失",
+      "reason": "已读正文未出现具体手撕题名"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/explore/6a4e6cb300000000210099fc",
+      "title": "字节AI应用后端开发一面",
+      "reason": "已读正文没有具体题名"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/explore/6ad8d5a9000000002c0125c8",
+      "title": "30场日常实习面经汇总（二）",
+      "reason": "已读正文为项目与八股目录，无可确认手撕题名"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/explore/69db8006000000001d01cf27",
+      "title": "秋招上岸字节后端，主包是怎么刷题的",
+      "reason": "已读正文为刷题建议，无可确认具体题名"
+    }
+  ]
+}
